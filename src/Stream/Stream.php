@@ -23,7 +23,7 @@ class Stream extends StreamWrapper
      */
     public function read3ByteDate()
     {
-        $y = unpack('c', $this->read());
+        $y = unpack('C', $this->read());
         $m = unpack('c', $this->read());
         $d = unpack('c', $this->read());
 
